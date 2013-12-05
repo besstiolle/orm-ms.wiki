@@ -30,3 +30,65 @@ A CountrySkeleton may have zero or many Cities but instead of saving a second ti
 *  An **Associative Key** is always a **Transient Field** eg: it's a virtual field witch won't be saved into the database.
 
 This entity have also a primary key and like for the Entity CitySkeleton i choose to let the default functionality of CmsMadeSimple. To make the link i will add a **Associative Key** inside the definition of the Entity. This is the framework that will make all the works for me.
+
+## The definition of an Entity
+
+### The base
+
+Each Entity have the same templating. For example, this is the Entity **Bar** used in the module **Foo**.
+
+#### The name of the php file : 
+
+Each definition of Entity must be made into the file ./modules/**Foo**/lib/class.entity.**Bar**.php
+Inside this file, you will be able to call it simply like ``` new Bar(); ```
+
+#### The template :
+
+```php
+<?php
+class Bar extends Entity {
+	public function __construct() {
+		parent::__construct('Foo','Bar');
+		
+		$this->add(new Field('field_one'	
+			[...]
+		));
+
+		$this->add(new Field('field_two'	
+			[...]
+		));
+
+		// repeat for each field of your entity
+	}	
+}
+?>
+```
+The constructor ``` parent::__construct('Foo','Bar'); ``` will let the framework knowing the existence of your Entity and the fact that it's an Entity of the module Foo.
+
+> /!\ even if an entity is linked to a module, you can't define 2 entities with the same class name inside two different modules
+
+#### The Field class :
+
+The constructor `new Field('field_two' ...)` has a numerous parameters and you can have all the details on [its apidoc](http://orm.furie.be/apidoc/Orm/Field.html#__construct). The minimum required by this constructor is the first two parameters : the name of the field (both in php and mysql) and the type of data that the field will contain (both in php and mysql).
+
+Some type will necessitate a third parameter : the max size of the data.
+
+Examples with only 2 parameters : 
+```php
+new Field('myNumber',CAST::INTEGER);
+new Field('aLargeField',CAST::BUFFER);
+```
+Examples with a third parameters : 
+```php
+new Field('myName',CAST::TEXT,32);
+```
+The class CAST has some other types for your modules. You can have all the supporting type into [its apidoc](http://orm.furie.be/apidoc/Orm/CAST.html)
+
+The Field constructor have 6 parameters :
+
+*  parameter \#1 : the name of the field
+*  parameter \#2 : the type with the class CAST
+*  parameter \#3 : (not always required) the size of the max value
+*  parameter \#4 : (not required) set it to FALSE if the field can't be null. By default is TRUE
+*  parameter \#5 : (not required) the type of the [Key](http://orm.furie.be/apidoc/Orm/KEY.html) : KEY::$PK, KEY::$FK, KEY::$AK for define a **Primary Key**, a **Foreign Key** and an **Associate Key**
+*  parameter \#6 : (not always required) the name of the distant Field. Requied if the parameter \#5 is set to KEY::$FK or KEY::$AK.
