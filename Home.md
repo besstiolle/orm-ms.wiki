@@ -8,7 +8,7 @@ Welcome to the orm-ms wiki!
 *  **[The Guide Of Installation](The-Guide-Of-Installation)** : Will provide some advices to download and install the packages.
 
 ### I've already some skills with this framework
-*  **[The advance configuration of the Entities](Entity-advance)** : Well.. it will be the last 10%, very useful for complexe modules
+*  **[The advance configuration of the Entities](Entity-advance)** : Well.. it will be the last 10%, very useful for complexes modules
 *  **[The Log management](log-management)** : All about logging the activities of your modules
 *  **[CRUD, Part ||](CRUD-advanced)** : More examples, explanation of the Criteria system...
 *  **[Inner mechanism](Mechanism-Advanced)** : Lot of explanation about advanced functionalities like the good use of the lazy mode, the caching system, ...
@@ -16,5 +16,10 @@ Welcome to the orm-ms wiki!
 
 ### I want to play in God mode
 *  **[How participate](How-Participate)** : All the documentation to help you participate to this amazing project
-*  **[The limits](Limitations)** : Learn some informations about the limit of the framwork
+*  **[The limits](Limitations)** : Learn some informations about the limit of the framework
 *  **[Read the changelog](Changelog)** : Learn about the last evolution of our API.
+
+### Some (good) links
+*  **[The apidoc](http://orm.furie.be/apidoc/index.html)** : all the documentation wrapped into a html website
+*  **[Project's page on the forge](http://dev.cmsmadesimple.org/projects/orm)** : you will find here all the releases.
+*  **[furie.be](http://furie.be)** : My own website
