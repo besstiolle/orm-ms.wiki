@@ -99,7 +99,7 @@ There is also other parameters but we will see them in the next documentation of
 
 ## UserSkeleton
 
-![uml diagram of OrmSkeleton entities](http://yuml.me/diagram/class/%5Bnote:%20generated%20:%202013-12-05%7Bbg:cornsilk%7D%5D,%5BUserSkeleton|user_id%20%20%28key%20auto-increment%29;login;name;description;date_creation;hour_last_modification%5D,%5BCitySkeleton)
+![uml diagram of OrmSkeleton entities](http://yuml.me/diagram/class/%5Bnote:%20generated%20:%202013-12-05%7Bbg:cornsilk%7D%5D,%5BUserSkeleton|user_id%20%20%28key%20auto-increment%29;login;name;description;date_creation;hour_last_modification%5D)
 
 ### Explanation The code
 
