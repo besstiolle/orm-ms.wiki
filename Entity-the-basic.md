@@ -89,6 +89,70 @@ The Field constructor have 6 parameters :
 *  parameter \#1 : the name of the field
 *  parameter \#2 : the type with the class CAST
 *  parameter \#3 : (not always required) the size of the max value
-*  parameter \#4 : (not required) set it to FALSE if the field can't be null. By default is TRUE
+*  parameter \#4 : (not required) set it to TRUE if the field can be null in database. By default is FALSE
 *  parameter \#5 : (not required) the type of the [Key](http://orm.furie.be/apidoc/Orm/KEY.html) : KEY::$PK, KEY::$FK, KEY::$AK for define a **Primary Key**, a **Foreign Key** and an **Associate Key**
 *  parameter \#6 : (not always required) the name of the distant Field. Requied if the parameter \#5 is set to KEY::$FK or KEY::$AK.
+
+### Other parameters
+
+There is also other parameters but we will see them in the next documentation of the Entities : 
+
+## UserSkeleton
+
+![uml diagram of OrmSkeleton entities](http://yuml.me/diagram/class/%5Bnote:%20generated%20:%202013-12-05%7Bbg:cornsilk%7D%5D,%5BUserSkeleton|user_id%20%20%28key%20auto-increment%29;login;name;description;date_creation;hour_last_modification%5D,%5BCitySkeleton)
+
+### Explanation The code
+
+you can find the [last version of this entity](https://github.com/besstiolle/orm-ms/blob/master/src/OrmSkeleton/lib/class.entity.userSkeleton.php) on github.
+```php
+$this->add(
+   [...]
+);
+```
+this part of the code is a function of the [Entity](http://orm.furie.be/apidoc/Orm/Entity.html#add) Class. It's take a [Field](http://orm.furie.be/apidoc/Orm/Field.html) object in parameter and return nothing. You can call it in two ways : `$this->add( [new Field(...)]);` or `$myField = new Field(...); $this->add($myField);` It's obviously the same.
+
+```php
+$this->add(new Field('user_id'	
+	, CAST::$INTEGER 
+	, null	        
+	, null 		// is required ! 
+	, KEY::$PK	// is a primary key (auto-incremented)
+));
+```
+The first field of my entity is its primary key and i give its the name of user_id. Like it's a KEY::$PK, i don't need to add the parameter \#6.
+```php
+$this->add(new Field('login'		
+	, CAST::$STRING
+	, 50	
+));
+```
+The second field of my entity is a text, a varchar(50) into my database and as it's required i don't need to add more than the three first parameters 
+```php
+$this->add(new Field('name'		
+	, CAST::$STRING
+	, 50	
+));
+```
+Same explanation. 
+```php		
+$this->add(new Field('description'		
+	, CAST::$BUFFER
+	, null
+	, TRUE
+));
+```
+This time i need a larger field for the description. I also define this field at TRUE so it won't be required.
+
+```php	
+$this->add(new Field('date_creation'
+	, CAST::$DATE
+));
+```
+A single field that will persist and will return the data under the pattern : YYYY-MM-DD 00:00:00
+
+```php	
+$this->add(new Field('hour_last_modification'		
+	, CAST::$TIME
+));
+```
+A single field that will persist and will return the data under the pattern : hh:mm:ss
