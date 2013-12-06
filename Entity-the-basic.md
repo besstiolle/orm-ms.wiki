@@ -2,7 +2,7 @@
 
 This is the uml diagram of the module OrmSkeleton
 
-![uml diagram of OrmSkeleton entities](http://yuml.me/diagram/class/%5Bnote:%20generated%20:%202013-12-05%7Bbg:cornsilk%7D%5D,%5BUserSkeleton|user_id%20%20%28key%20auto-increment%29;login;name;description;date_creation;hour_last_modification%5D,%5BCitySkeleton|city_id%20%28key%29;labelCity;country%5D,%5BCountrySkeleton|country_id%20%28key%29;labelCountry;cities%20%28transient%20field%29%5D,%5BCitySkeleton%5D%3C%3E1-cities%200..*%3E%5BCountrySkeleton%5D,%5BCountrySkeleton%5D1-country%200..*%5BCitySkeleton%5D)
+![uml diagram of OrmSkeleton entities](http://yuml.me/diagram/class/%5Bnote:%20generated%20:%202013-12-06%7Bbg:cornsilk%7D%5D,%5BUserSkeleton|user_id%20%20%28key%20auto-increment%29;login;name;description;date_creation;hour_last_modification%5D,%5BCitySkeleton|city_id%20%28key%29;labelCity;country%5D,%5BCountrySkeleton|country_id%20%28key%29;labelCountry;cities%20%28transient%20field%29%5D,%5BCitySkeleton%5D%3C%3E1-cities%200..*%3E%5BCountrySkeleton%5D)
 
 As you can see, this module is made to help you to understand the basic notions of the Entity. In OrmSkeleton you have 3 entities.
 
@@ -99,7 +99,7 @@ There is also other parameters but we will see them in the next documentation of
 
 ## UserSkeleton
 
-![uml diagram of OrmSkeleton entities](http://yuml.me/diagram/class/%5Bnote:%20generated%20:%202013-12-05%7Bbg:cornsilk%7D%5D,%5BUserSkeleton|user_id%20%20%28key%20auto-increment%29;login;name;description;date_creation;hour_last_modification%5D)
+![uml diagram of OrmSkeleton entities](http://yuml.me/diagram/class/%5Bnote:%20generated%20:%202013-12-06%7Bbg:cornsilk%7D%5D,%5BUserSkeleton|user_id%20%20%28key%20auto-increment%29;login;name;description;date_creation;hour_last_modification%5D)
 
 ### Explanation of the code
 
@@ -159,7 +159,7 @@ A single field that will persist and will return the data under the pattern : hh
 
 ## CitySkeleton
 
-![uml diagram of CitySkeleton entity](http://yuml.me/diagram/class/%5Bnote:%20generated%20:%202013-12-05%7Bbg:cornsilk%7D%5D,%5BCitySkeleton|city_id%20%28key%29;labelCity;country%5D,%5BCountrySkeleton|country_id%20%28key%29;...%5D,%5BCountrySkeleton%5D1-country%200..*%5BCitySkeleton%5D)
+![uml diagram of CitySkeleton entity](http://yuml.me/diagram/class/%5Bnote:%20generated%20:%202013-12-06%7Bbg:cornsilk%7D%5D,%5BCitySkeleton|city_id%20%28key%29;labelCity;country%5D,%5BCountrySkeleton|country_id%20%28key%29;...%5D,%5BCitySkeleton%5D%3C%3E1-cities%200..*%3E%5BCountrySkeleton%5D)
 
 ### Explanation of the code
 
