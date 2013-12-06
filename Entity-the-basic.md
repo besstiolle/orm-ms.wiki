@@ -156,3 +156,55 @@ $this->add(new Field('hour_last_modification'
 ));
 ```
 A single field that will persist and will return the data under the pattern : hh:mm:ss
+
+## CitySkeleton
+
+![uml diagram of CitySkeleton entity](http://yuml.me/diagram/class/%5Bnote:%20generated%20:%202013-12-05%7Bbg:cornsilk%7D%5D,%5BCitySkeleton|city_id%20%28key%29;labelCity;country%5D,%5BCountrySkeleton|country_id%20%28key%29;...%5D,%5BCountrySkeleton%5D1-country%200..*%5BCitySkeleton%5D)
+
+### Explanation of the code
+
+you can find the [last version of this entity](https://github.com/besstiolle/orm-ms/blob/master/src/OrmSkeleton/lib/class.entity.citySkeleton.php) on github.
+
+```php
+$this->add(new Field('country'	
+	, CAST::$INTEGER 
+	, null	
+	, null 		// is required ! 
+	, KEY::$FK	// is a foreign key
+	, "countrySkeleton.country_id"  // It's simply "nameOfTheOtherEntity.nameOfTheField 
+));
+```
+This field is a Foreign Key. It will be persist into the database and will content the **country_id** value of a **countrySkeleton** Entity. That's why we can't delete any country without control.
+Please note that `$myCity->get('country');` will return a integer and not a Entity Country.
+
+## CitySkeleton
+
+![uml diagram of CitySkeleton entity](http://yuml.me/diagram/class/%5Bnote:%20generated%20:%202013-12-06%7Bbg:cornsilk%7D%5D,%5BCitySkeleton|city_id%20%28key%29;...%5D,%5BCountrySkeleton|country_id%20%28key%29;labelCountry;cities%20%28transient%20field%29%5D,%5BCitySkeleton%5D%3C%3E1-cities%200..*%3E%5BCountrySkeleton%5D)
+
+### Explanation of the code
+
+you can find the [last version of this entity](https://github.com/besstiolle/orm-ms/blob/master/src/OrmSkeleton/lib/class.entity.countrySkeleton.php) on github.
+
+```php
+$this->add(new Field('cities'	
+	, CAST::$NONE   // It won't be persist into the database
+	, null	
+	, TRUE 		// it's not required. A country can have zero city.
+	, KEY::$AK	// it's a associate key as soon it's a virtual link to a bunch of Cities
+	, "citySkeleton.country" // It's simply "nameOfTheOtherEntity.nameOfMyFKCorrespondence
+));
+```
+
+the field cities, as it's an Associative Key won't be persist into the database. It will content an array : all the ids of CitySkeleton that are still used the current Country.
+
+```
+public function initTable(){
+	$country1 = new CountrySkeleton();
+	$country1->set('labelCountry', 'France');
+	$country1->save();
+	
+	[...]
+}
+```php
+
+The function initTable() can be define in each Entity. It will be call just after you call the CORE::createTable(), usually in the method.install.php file of your module. It's the best localisation to insert some Entity into your database. When you try to save a CountrySkeleton you don't need to populate it's country_id because this field is auto-incremental. you don't need to populate the Field cities : it's a virtual field.
