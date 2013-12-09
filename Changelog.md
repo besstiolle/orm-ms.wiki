@@ -1,0 +1,19 @@
+## Version 0.1.x
+### Version 0.1.0
+*  **ADD** : UUID type Field [Read More](https://github.com/besstiolle/orm-ms/issues/6)
+*  **ADD** : DATETIME type Field [Read More](https://github.com/besstiolle/orm-ms/issues/17)
+*  **ADD** : Unique Index on column [Read More](https://github.com/besstiolle/orm-ms/issues/1)
+*  **ADD** : Default values on column [Read More](https://github.com/besstiolle/orm-ms/issues/7)
+*  **ADD** : new autoincrement system [Read More](https://github.com/besstiolle/orm-ms/issues/3)
+*  **ADD** : New example of Entity in OrmSkeleton : BookSkeleton
+*  **ADD** : recursive directory search in lib directory [Read More](https://github.com/besstiolle/orm-ms/issues/16)
+*  **CHANGE** : improvement of the OrmSkeleton forms 
+*  **FIX** : apidoc mistakes
+
+## Version 0.0.x
+### version 0.0.2
+*  **FIX** : lot of Bugs 
+*  **ADD** : improvement of the Associate Key functionality 
+
+### version 0.0.1
+*  First Release
