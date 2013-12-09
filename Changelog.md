@@ -1,8 +1,8 @@
-## Version 0.3.x [[Read More]](https://github.com/besstiolle/orm-ms/issues?milestone=3&state=open)
+## Version 0.3.x [Read More](https://github.com/besstiolle/orm-ms/issues?milestone=3&state=open)
 
-## Version 0.2.x [[Read More]](https://github.com/besstiolle/orm-ms/issues?milestone=2&state=open)
+## Version 0.2.x [Read More](https://github.com/besstiolle/orm-ms/issues?milestone=2&state=open)
 
-## Version 0.1.x [[Read More]](https://github.com/besstiolle/orm-ms/issues?milestone=1&state=open)
+## Version 0.1.x [Read More](https://github.com/besstiolle/orm-ms/issues?milestone=1&state=open)
 ### Version 0.1.0
 *  **ADD** : UUID type Field [Read More](https://github.com/besstiolle/orm-ms/issues/6)
 *  **ADD** : DATETIME type Field [Read More](https://github.com/besstiolle/orm-ms/issues/17)
