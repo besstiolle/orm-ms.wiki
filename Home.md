@@ -4,8 +4,7 @@ Welcome to the orm-ms wiki!
 
 *  **[Geek-tionary](wiki/geek-dictionary)** : if it's the first time that you heard the concept of ORM in informatique, you should take a look inside our [geek-tionary](wiki/geek-dictionary).
 *  **[Description of a basic entity](wiki/Entity-the-basic)** :  Before writing a single line of code, you will find here some example extract from the ormSkeleton module. These examples will cover 90% of your necessities
-*  **[The Guide Of Installation](wiki/The-Guide-Of-Installation)** : Will provide some advices to download and install the packages.
-*  **[The Guide Of Quick Start](wiki/The-Guide-Of-Quick-Start)** : a kit for a quick start of your modules : implementation, first lines of codes, ...
+*  **[The Guide Of Quick Start](wiki/The-Guide-Of-Quick-Start)** : a kit for a quick start of your modules : installation, implementation, first lines of codes, ...
 *  **[CRUD, the basic functions](wiki/CRUD-the-basic)** : some simple examples extracted from the ormSkeleton module. 
 
 ### I've already some skills with this framework
