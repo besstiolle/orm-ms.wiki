@@ -21,4 +21,6 @@ Read more about the definitions of the [Basic Entities](Entity-the-basic) and th
 
 ## Step 3 : Code baby, code...
 
-**TODO**
+You can using the CRUD methods to start your module. Create Read Update and Delete operations are very simple functions into the Orm Framework. [Read more](https://github.com/besstiolle/orm-ms/wiki/CRUD-the-basic)
+
+For an advance use of the framework (count, criteria, ...) you can also take a look inside the [second part of the CRUD](CRUD-advanced) functions
