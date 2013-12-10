@@ -63,7 +63,21 @@ if($bar != null) {
 CORE::update(new Bar(),$bar);
 ```
 
-Delete
+## Delete
 
+You can delete a Entity Bar with its id(s)
 
-And Also 
+```php
+CORE::deleteById(new Bar(),23);
+CORE::deleteByIds(new Bar(),array(23,24,25));
+```
+
+## And Also 
+
+You can count the number of Entity Bar in your database
+
+```php
+CORE::countAll(new Bar());
+```
+
+And now you can take a look inside the [advanced Crud functions](CRUD-advanced)
