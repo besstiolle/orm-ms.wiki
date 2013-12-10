@@ -1,6 +1,6 @@
 ## Step 0 : Install the Orm Framework
 
-[learn more](wiki/The-Guide-Of-Installation) about the installation of the Orm Framework
+[Learn more](The-Guide-Of-Installation) about the installation of the Orm Framework
 
 ## Step 1 : Extends the Orm Framework
 
@@ -17,4 +17,6 @@ class Foo extends Orm
 
 ## Step 2 : Define your own Entities
 
-Read more about the definitions of the [Basic Entities](wiki/Entity-the-basic) and the [Advances Entities](wiki/Entity-advance)
+Read more about the definitions of the [Basic Entities](Entity-the-basic) and the [Advances Entities](Entity-advance)
+
+## Step 3 : Code baby, code...
