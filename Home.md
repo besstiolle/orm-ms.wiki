@@ -1,4 +1,4 @@
-Welcome to the orm-ms wiki!
+Welcome to the Orm Framework wiki!
 
 ### I'm a noob
 
