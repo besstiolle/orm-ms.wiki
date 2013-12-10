@@ -6,13 +6,13 @@
 
 ### Install the OrmSkeleton
 
-*  This project is the perfect kit-starter module to begin your own development. It's need the Orm for working
+*  This project is the perfect kit-starter module to begin your own development. It's need the Orm Framework for working
 
 *  This module is a simple CmsMadeSimple's module. You can download it on [the forge page](http://dev.cmsmadesimple.org/project/files/1250). As for the framework you can find the last developments into the [master.zip file ](https://github.com/besstiolle/orm-ms/archive/master.zip). Since the version 0.1.0 of OrmSkeleton you only need to upgrade your current version of OrmSkeleton to reset all its informations.
 
 ### Install the OrmUT
 
-*  This project will only contains some unit test. You don't need it for your own development.  It's need the Orm for working
+*  This project will only contains some unit test. You don't need it for your own development.  It's need the Orm Framework for working
 
 
 ## Step 1 : Extends the Orm Framework
