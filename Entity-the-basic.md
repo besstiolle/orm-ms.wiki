@@ -12,7 +12,7 @@ It's a single entity without any relation to another one.
 *  We can delete it without any controls.
 *  We can't access to another entity from this one.
 
-This entity have also a primary key. It's a simple id, a number that will be auto-incremented. In CmsMadeSimple the sequence used to auto-increment is made with a second table for backward compatibility with older database. For the entity UserSkeleton i chooses to change this functionality for using the inner functionality of Mysql : the field is auto-increment without any additional table.
+This entity have also a primary key. It's a simple id, a number that will be auto-incremented. In CmsMadeSimple the sequence used to auto-increment is made with a second table for backward compatibility with older database. You have the possibility to [change this mechanism](Entity-advance#mysql-autoincrement). 
 
 ### CitySkeleton
 
