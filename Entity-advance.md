@@ -8,7 +8,11 @@ Additionally to the [basics Entity](Entity-the-basic), the module OrmSkeleton pr
 
 The unique Key in the BookSkeleton Entity will forbid persisting 2 books with the same title in the database. Instead of that, an Exception will be throw by the framework.
 
-The code : 
+The code after adding all your fields : 
+
+```php
+$this->garnishUniqueKeys(array('title'));
+```
 
 ### The Default value
 
@@ -16,10 +20,32 @@ The default value will automatically assign a value if the Field is Null before 
 
 > You can't assign a default value if the Field is Nullable !
 
-The code : 
+The code after adding all your fields : 
+
+```php
+$this->garnishDefaultValue('description',"It's a great Book");
+```
 
 ### Mysql autoincrement
 
 In CmsMadeSimple the sequence used to the auto-increment is made with a second table for backward compatibility with older database. For your entity you can change this functionality for using the inner functionality of Mysql : the field is auto-increment without any additional table.
 
+The code after adding all your fields : 
+
+```php
+$this->garnishAutoincrement();
+```
+
+### the UUID Field
+
+The UUID Field is a shortcut to define a varchar(36) which need to match the pattern of an [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
 The code : 
+
+```php
+$this->add(new Field('uuid'		
+  , CAST::$UUID
+));
+```
+
+> An UUID Field can be nullable if you specified it
