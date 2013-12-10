@@ -10,12 +10,12 @@ Welcome to the Orm Framework wiki!
 ### I've already some skills with this framework
 *  **[The advance configuration of the Entities](wiki/Entity-advance)** : Well.. it will be the last 10%, very useful for complexes modules
 *  **[The Log management](wiki/log-management)** : All about logging the activities of your modules
-*  **[CRUD, Part ||](wiki/CRUD-advanced)** : More examples, explanation of the Criteria system...
-*  **[Inner mechanism](wiki/Mechanism-Advanced)** : Lot of explanation about advanced functionalities like the good use of the lazy mode, the caching system, ...
-*  **[The Guide Of Migration](wiki/The-Guide-Of-Migration)** : Some advices to help you migrate your projects with this framework.
+*  **[CRUD, Part ||](wiki/CRUD-advanced)** **TODO** : More examples, explanation of the Criteria system...
+*  **[Inner mechanism](wiki/Mechanism-Advanced)** **TODO** : Lot of explanation about advanced functionalities like the good use of the lazy mode, the caching system, ...
+*  **[The Guide Of Migration](wiki/The-Guide-Of-Migration)** **TODO** : Some advices to help you migrate your projects with this framework.
 
 ### I want to play in God mode
-*  **[How participate](wiki/How-Participate)** : All the documentation to help you participate to this amazing project
+*  **[How participate](wiki/How-Participate)** **TODO** : All the documentation to help you participate to this amazing project
 *  **[The limits](wiki/Limitations)** : Learn some informations about the limit of the framework
 *  **[Read the changelog](wiki/Changelog)** : Learn about the last evolution of our API.
 
