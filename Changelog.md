@@ -6,6 +6,7 @@
 ### Version 0.1.1
 *  **FIX** : some mistakes caused by the refactoring of version 0.1.0
 *  **FIX** : add headers in the Foo.module.php file [Read More](https://github.com/besstiolle/orm-ms/issues/25)
+
 ### Version 0.1.0
 *  **ADD** : UUID type Field [Read More](https://github.com/besstiolle/orm-ms/issues/6)
 *  **ADD** : DATETIME type Field [Read More](https://github.com/besstiolle/orm-ms/issues/17)
