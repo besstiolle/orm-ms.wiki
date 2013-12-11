@@ -1,4 +1,4 @@
-## UML Diagram
+### UML Diagram
 
 This is the uml diagram of the module OrmSkeleton
 
@@ -6,7 +6,7 @@ This is the uml diagram of the module OrmSkeleton
 
 As you can see, this module is made to help you to understand the basic notions of the Entity. In OrmSkeleton you have 3 entities.
 
-### UserSkeleton
+#### UserSkeleton
 
 It's a single entity without any relation to another one.
 *  We can delete it without any controls.
@@ -14,7 +14,7 @@ It's a single entity without any relation to another one.
 
 This entity have also a primary key. It's a simple id, a number that will be auto-incremented. In CmsMadeSimple the sequence used to auto-increment is made with a second table for backward compatibility with older database. You have the possibility to [change this mechanism](Entity-advance#mysql-autoincrement). 
 
-### CitySkeleton
+#### CitySkeleton
 
 Each city must have one and only one Country, we need to persist the id of this country to make the relation. 
 *  We can delete any City without any controls.
@@ -22,7 +22,7 @@ Each city must have one and only one Country, we need to persist the id of this 
 
 This entity have also a primary key but in this case i choose to let the default functionality of CmsMadeSimple. To make the link i will add a **Foreign Key** inside the definition of the Entity. A **Foreign Key** is a real field into the database like all the others but the framework will be able to make a virtual connexion to the entity CountrySkeleton.
 
-### CountrySkeleton
+#### CountrySkeleton
 
 A CountrySkeleton may have zero or many Cities but instead of saving a second time this information, we will let the framework making the connection.
 *  We can't delete the country it at least a city is still linked.
@@ -31,18 +31,18 @@ A CountrySkeleton may have zero or many Cities but instead of saving a second ti
 
 This entity have also a primary key and like for the Entity CitySkeleton i choose to let the default functionality of CmsMadeSimple. To make the link i will add a **Associative Key** inside the definition of the Entity. This is the framework that will make all the works for me.
 
-## The definition of an Entity
+### The definition of an Entity
 
-### The base
+#### The base
 
 Each Entity have the same templating. For example, this is the Entity **Bar** used in the module **Foo**.
 
-#### The name of the php file : 
+##### The name of the php file : 
 
 Each definition of Entity must be made into the file ./modules/**Foo**/lib/class.entity.**Bar**.php
 Inside this file, you will be able to call it simply like ``` new Bar(); ```
 
-#### The template :
+##### The template :
 
 ```php
 <?php
@@ -68,7 +68,7 @@ The constructor ``` parent::__construct('Foo','Bar'); ``` will let the framework
 
 > /!\ even if an entity is linked to a module, you can't define 2 entities with the same class name inside two different modules
 
-#### The OrmField class :
+##### The OrmField class :
 
 The constructor `new OrmField('field_two' ...)` has a numerous parameters and you can have all the details on [its apidoc](http://orm.furie.be/apidoc/Orm/OrmField.html#__construct). The minimum required by this constructor is the first two parameters : the name of the field (both in php and mysql) and the type of data that the field will contain (both in php and mysql).
 
@@ -94,15 +94,15 @@ The OrmField constructor have 6 parameters :
 *  parameter \#5 : (not required) the type of the [OrmKey](http://orm.furie.be/apidoc/Orm/OrmKEY.html) : OrmKEY::$PK, OrmKEY::$FK, OrmKEY::$AK for define a **Primary Key**, a **Foreign Key** and an **Associate Key**
 *  parameter \#6 : (not always required) the name of the distant field. Required if the parameter \#5 is set to OrmKEY::$FK or OrmKEY::$AK.
 
-### Other parameters
+#### Other parameters
 
 There is also other parameters but we will see them in the next documentation of the Entities : 
 
-## UserSkeleton
+### UserSkeleton
 
 ![uml diagram of OrmSkeleton entities](http://yuml.me/diagram/class/%5Bnote:%20generated%20:%202013-12-06%7Bbg:cornsilk%7D%5D,%5BUserSkeleton|user_id%20%20%28key%20auto-increment%29;login;name;description;date_creation;hour_last_modification%5D)
 
-### Explanation of the code
+#### Explanation of the code
 
 you can find the [last version of this entity](https://github.com/besstiolle/orm-ms/blob/master/src/OrmSkeleton/lib/class.entity.userSkeleton.php) on github.
 ```php
@@ -158,11 +158,11 @@ $this->add(new OrmField('hour_last_modification'
 ```
 A single field that will persist and will return the data under the pattern : hh:mm:ss
 
-## CitySkeleton
+### CitySkeleton
 
 ![uml diagram of CitySkeleton entity](http://yuml.me/diagram/class/%5Bnote:%20generated%20:%202013-12-06%7Bbg:cornsilk%7D%5D,%5BCitySkeleton|city_id%20%28key%29;labelCity;country%5D,%5BCountrySkeleton|country_id%20%28key%29;...%5D,%5BCitySkeleton%5D%3C%3E1-cities%200..*%3E%5BCountrySkeleton%5D)
 
-### Explanation of the code
+#### Explanation of the code
 
 you can find the [last version of this entity](https://github.com/besstiolle/orm-ms/blob/master/src/OrmSkeleton/lib/class.entity.citySkeleton.php) on github.
 
@@ -178,11 +178,11 @@ $this->add(new OrmField('country'
 This field is a Foreign Key. It will be persist into the database and will content the **country_id** value of a **countrySkeleton** Entity. That's why we can't delete any country without control.
 Please note that `$myCity->get('country');` will return a integer and not a Entity Country.
 
-## CitySkeleton
+### CitySkeleton
 
 ![uml diagram of CitySkeleton entity](http://yuml.me/diagram/class/%5Bnote:%20generated%20:%202013-12-06%7Bbg:cornsilk%7D%5D,%5BCitySkeleton|city_id%20%28key%29;...%5D,%5BCountrySkeleton|country_id%20%28key%29;labelCountry;cities%20%28transient%20field%29%5D,%5BCitySkeleton%5D%3C%3E1-cities%200..*%3E%5BCountrySkeleton%5D)
 
-### Explanation of the code
+#### Explanation of the code
 
 you can find the [last version of this entity](https://github.com/besstiolle/orm-ms/blob/master/src/OrmSkeleton/lib/class.entity.countrySkeleton.php) on github.
 
