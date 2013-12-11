@@ -19,10 +19,10 @@ All the messages generated are written into a temp file : `./tmp/cache/orm.log` 
 You only need to know 4 functions : 
 
 ```php
-TRACE::debug('I am here !');
-TRACE::info('Everything was okay');
-TRACE::warn('Wrong parameter detected');
-TRACE::error('Boom... Head shoot !');
+OrmTRACE::debug('I am here !');
+OrmTRACE::info('Everything was okay');
+OrmTRACE::warn('Wrong parameter detected');
+OrmTRACE::error('Boom... Head shoot !');
 ```
 
 if the level of debug selected in the admin panel of the module Orm is high enough, your message will be add to the others
@@ -30,10 +30,10 @@ if the level of debug selected in the admin panel of the module Orm is high enou
 Example : if my level of debug selected is WARN
 
 ```php
-TRACE::debug('I am here !');
-TRACE::info('Everything was okay');
-TRACE::warn('Wrong parameter detected');
-TRACE::error('Boom... Head shoot !');
+OrmTRACE::debug('I am here !');
+OrmTRACE::info('Everything was okay');
+OrmTRACE::warn('Wrong parameter detected');
+OrmTRACE::error('Boom... Head shoot !');
 ```
 
 Will produce in the console : 
