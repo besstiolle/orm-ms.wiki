@@ -15,6 +15,7 @@
 *  **ADD** : new autoincrement system [Read More](https://github.com/besstiolle/orm-ms/issues/3)
 *  **ADD** : New example of Entity in OrmSkeleton : BookSkeleton
 *  **ADD** : recursive directory search in lib directory [Read More](https://github.com/besstiolle/orm-ms/issues/16)
+*  **ADD** : New console to check the logs (in the admin panel of the Orm module) [Read More](https://github.com/besstiolle/orm-ms/issues/12)
 *  **CHANGE** : improvement of the OrmSkeleton forms 
 *  **FIX** : apidoc mistakes
 
