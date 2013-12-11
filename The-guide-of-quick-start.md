@@ -1,20 +1,20 @@
-## Step 0 : Install the Orm Framework
+### Step 0 : Install the Orm Framework
 
 *  The Orm framework is wrapped into a cmsmadesimple's module. You don't have to change anything. You can download it on [the forge page](http://dev.cmsmadesimple.org/project/files/1250)
 
 *  You can also test the framework with the nightly builds. Download [the project on github](https://github.com/besstiolle/orm-ms/archive/master.zip) and copy/past the directory /src/Orm inside the directory ./modules of your CmsMadeSimple installation.
 
-### Install the OrmSkeleton
+#### Install the OrmSkeleton
 
 *  This project is the perfect kit-starter module to begin your own development. It's need the Orm Framework for working
 
 *  This module is a simple CmsMadeSimple's module. You can download it on [the forge page](http://dev.cmsmadesimple.org/project/files/1250). As for the framework you can find the last developments into the [master.zip file ](https://github.com/besstiolle/orm-ms/archive/master.zip). Since the version 0.1.0 of OrmSkeleton you only need to upgrade your current version of OrmSkeleton to reset all its informations.
 
-### Install the OrmUT
+#### Install the OrmUT
 
 *  This project will only contains some unit test. You don't need it for your own development.  It's need the Orm Framework for working
 
-## Step 1 : Extends the Orm Framework
+### Step 1 : Extends the Orm Framework
 
 * In the file `./modules/Foo/Foo.module.php` , just after the start of the file `<?php` add this code to force the loading of the Orm Classes. ([bug #25](https://github.com/besstiolle/orm-ms/issues/25))
 
@@ -40,11 +40,11 @@ class Foo extends Orm
 ```
 > Note : don't worry about the CMSModule functions, You will still be able to use them.
 
-## Step 2 : Define your own Entities
+### Step 2 : Define your own Entities
 
 *  Read more about the definitions of the [Basic Entities](Entity-the-basic) and the [Advances Entities](Entity-advance)
 
-## Step 3 : Code baby, code...
+### Step 3 : Code baby, code...
 
 *  You can using the CRUD methods to start your module. Create Read Update and Delete operations are very simple functions into the Orm Framework. [Read more](https://github.com/besstiolle/orm-ms/wiki/CRUD-the-basic)
 
