@@ -2,7 +2,7 @@
 
 ![uml diagram of OrmSkeleton entities](http://yuml.me/diagram/plain;/class/%5Bnote:%20generated%20:%202013-12-10%7Bbg:cornsilk%7D%5D,%5BBookSkeleton|book_id%20%20%28key%20auto-increment%29;title%20%28unique%29;description%20%28default=It%27s%20a%20great%20Book%29;uuid;%5D.png)
 
-Additionally to the [basics Entity](Entity-the-basic), the module OrmSkeleton provide some Entities with more functionality.
+Additionally to the [basics Entity](Entity-the-basic), the module OrmSkeleton provide some Entities with more functionalities.
 
 ### The Unique Key
 
