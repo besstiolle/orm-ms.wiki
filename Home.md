@@ -20,6 +20,6 @@ Welcome to the Orm Framework wiki!
 *  **[Read the changelog](wiki/Changelog)** : Learn about the last evolution of our API.
 
 ### Some (good) links
-*  **[The apidoc](wiki/http://orm.furie.be/apidoc/index.html)** : all the documentation wrapped into a html website
-*  **[Project's page on the forge](wiki/http://dev.cmsmadesimple.org/projects/orm)** : you will find here all the releases.
-*  **[furie.be](wiki/http://furie.be)** : My own website
+*  **[The apidoc](http://orm.furie.be/apidoc/index.html)** : all the documentation wrapped into a html website
+*  **[Project's page on the forge](http://dev.cmsmadesimple.org/projects/orm)** : you will find here all the releases.
+*  **[furie.be](http://furie.be)** : My own website
