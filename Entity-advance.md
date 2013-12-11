@@ -4,7 +4,7 @@
 
 Additionally to the [basics Entity](Entity-the-basic), the module OrmSkeleton provide some Entities with more functionality.
 
-#### The Unique Key
+### The Unique Key
 
 The unique Key in the BookSkeleton Entity will forbid persisting 2 books with the same title in the database. Instead of that, an Exception will be throw by the framework.
 
@@ -14,7 +14,7 @@ The code after adding all your fields :
 $this->garnishUniqueKeys(array('title'));
 ```
 
-#### The Default value
+### The Default value
 
 The default value will automatically assign a value if the Field is Null before saving it in the database. 
 
@@ -26,7 +26,7 @@ The code after adding all your fields :
 $this->garnishDefaultValue('description',"It's a great Book");
 ```
 
-#### Mysql autoincrement
+### Mysql autoincrement
 
 In CmsMadeSimple the sequence used to the auto-increment is made with a second table for backward compatibility with older database. For your entity you can change this functionality for using the inner functionality of Mysql : the field is auto-increment without any additional table.
 
@@ -36,7 +36,7 @@ The code after adding all your fields :
 $this->garnishAutoincrement();
 ```
 
-#### the UUID Field
+### the UUID Field
 
 The UUID Field is a shortcut to define a varchar(36) which need to match the pattern of an [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
