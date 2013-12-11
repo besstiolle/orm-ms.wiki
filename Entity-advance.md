@@ -43,8 +43,8 @@ The UUID Field is a shortcut to define a varchar(36) which need to match the pat
 The code : 
 
 ```php
-$this->add(new Field('uuid'		
-  , CAST::$UUID
+$this->add(new OrmField('uuid'		
+  , OrmCAST::$UUID
 ));
 ```
 
