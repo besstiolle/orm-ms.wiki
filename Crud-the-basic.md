@@ -1,4 +1,4 @@
-## Create
+### Create
 
 To initiate a new Entity you simply need to call it
 
@@ -28,7 +28,7 @@ $bar->save();
 OrmCore::insert(new Bar(),$bar);
 ```
 
-##Research
+###Read
 
 Here you will find some advice to retrieve your persisted data
 
@@ -45,7 +45,7 @@ OrmCore::findByIds(new Bar(), array(23,24,25));
 
 Will return the Bar(s) with the id(s) in parameter. It may return null or a empty array if there is no Bar with the id(s) in your database
 
-## Update
+### Update
 
 Basically the function is exactly the same than creation
 
@@ -63,7 +63,7 @@ if($bar != null) {
 OrmCore::update(new Bar(),$bar);
 ```
 
-## Delete
+### Delete
 
 You can delete a Entity Bar with its id(s)
 
@@ -72,7 +72,7 @@ OrmCore::deleteById(new Bar(),23);
 OrmCore::deleteByIds(new Bar(),array(23,24,25));
 ```
 
-## And Also 
+### And Also 
 
 You can count the number of Entity Bar in your database
 
