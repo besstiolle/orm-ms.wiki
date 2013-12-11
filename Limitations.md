@@ -1,7 +1,7 @@
 ## It doesn't work yet, but it will work on the next versions :
 
 *  We don't manage the "indexing" system of Mysql (but we will into the [0.2.x](https://github.com/besstiolle/orm-ms/issues/milestones))
-*  An Entity can't have a "compouned key" (but we will into the [0.2.x](https://github.com/besstiolle/orm-ms/issues/milestones))
+*  An Entity can't have a "compounded key" (but we will into the [0.2.x](https://github.com/besstiolle/orm-ms/issues/milestones))
 
 ## It will work soon :
 
