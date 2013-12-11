@@ -14,15 +14,27 @@
 
 *  This project will only contains some unit test. You don't need it for your own development.  It's need the Orm Framework for working
 
-
 ## Step 1 : Extends the Orm Framework
 
-*  In the file `./modules/Foo/Foo.module.php` your module Foo usually will extend the CmsModule class like this
+* In the file `./modules/Foo/Foo.module.php` , just after the start of the file `<?php` add this code to force the loading of the Orm Classes. ([bug #25](https://github.com/besstiolle/orm-ms/issues/25))
+
+```php
+/* Force the loading of Orm Framework BEFORE this module */
+$config = cmsms()->GetConfig();
+$Orm = $config['root_path'].'/modules/Orm/Orm.module.php';
+if( !is_readable( $Orm ) ) {
+  echo '<h1><font color="red">ERROR: The Orm Framework could not be found [<a href="https://github.com/besstiolle/orm-ms/wiki">help</a>].</font></h1>';
+  return;
+}
+require_once($Orm);
+```
+
+*  Always in the file `./modules/Foo/Foo.module.php`, your module Foo usually extends the CmsModule class like this
 
 ```php
 class Foo extends CMSModule
 ```
-You just have to change to extends the Orm framework.
+You just have to change this to extends the Orm framework.
 ```php
 class Foo extends Orm
 ```
