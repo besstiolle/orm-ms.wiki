@@ -4,14 +4,21 @@
 
 Additionally to the [basics Entity](Entity-the-basic), the module OrmSkeleton provide some Entities with more functionalities.
 
-### The Unique Key
-
-The unique Key in the BookSkeleton Entity will forbid persisting 2 books with the same title in the database. Instead of that, an Exception will be throw by the framework.
+### The Index and the Unique Index 
+The index in the BookSkeleton Entity on the Field UUID could accelerate the research (select * from table where UUID = 'xxx'). 
 
 The code after adding all your fields : 
 
 ```php
-$this->garnishUniqueKeys(array('title'));
+$this->addIndexes('uuid');
+```
+
+The unique index in the BookSkeleton Entity will forbid persisting 2 books with the same title in the database. Instead of that, an Exception will be throw by the framework.
+
+The code after adding all your fields : 
+
+```php
+$this->addIndexes('title', true);
 ```
 
 ### The Default value
