@@ -7,7 +7,7 @@
 #### Version 0.1.?
 *  **ADD** : DOUBLE type Field [Read More](https://github.com/besstiolle/orm-ms/issues/33)
 *  **ADD** : Catching Mysql Exception [Read More](https://github.com/besstiolle/orm-ms/issues/13)
-*  **ADD** : Exception is now thrown when field doesn't exists in Criteria system
+*  **ADD** : Exception is now thrown when field doesn't exists in Criteria system [Read More](https://github.com/besstiolle/orm-ms/issues/29)
 *  **CHANGE** : The module OrmUT won't install table anymore during it's own installation
 *  **CHANGE** : the deprecated SetParameters from the "Orm*.module.php" files
 *  **FIX** : the DATETIME Field finally work
