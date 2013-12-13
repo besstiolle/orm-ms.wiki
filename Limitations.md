@@ -25,3 +25,5 @@ if( !is_readable( $Orm ) ) {
 require_once($Orm);
 ```
 
+*  If your module inherit from CgExtensions you won't be able to use the Orm Framework since that PHP doesn't allow multiple inheritance. A solution is to modify the file ```/modules/Orm/Orm.module.php``` change the first lines ```class Orm extends CMSModule {``` to ```class Orm extends CgExtensions {```. Now your modules can inherit from Orm instead of CgExtensions and they can still using the CgExtensions functionalities. Obviously this modification will need to be done each time you upgrade the Orm module.
+
