@@ -3,6 +3,15 @@
 ### Version 0.2.x [Read More](https://github.com/besstiolle/orm-ms/issues?milestone=2&state=open)
 
 ### Version 0.1.x [Read More](https://github.com/besstiolle/orm-ms/issues?milestone=1&state=open)
+
+#### Version 0.1.?
+*  **ADD** : DOUBLE type Field [Read More](https://github.com/besstiolle/orm-ms/issues/33)
+*  **ADD** : Catching Mysql Exception [Read More](https://github.com/besstiolle/orm-ms/issues/13)
+*  **ADD** : Exception is now thrown when field doesn't exists in Criteria system
+*  **CHANGE** : The module OrmUT won't install table anymore during it's own installation
+*  **CHANGE** : the deprecated SetParameters from the "Orm*.module.php" files
+*  **FIX** : the DATETIME Field finally work
+
 #### Version 0.1.1
 *  **FIX** : some mistakes caused by the refactoring of version 0.1.0
 *  **FIX** : add headers in the Foo.module.php file [Read More](https://github.com/besstiolle/orm-ms/issues/25)
