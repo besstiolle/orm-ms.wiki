@@ -2,15 +2,22 @@
 
 ### Version 0.2.x [Read More](https://github.com/besstiolle/orm-ms/issues?milestone=2&state=open)
 
-### Version 0.1.x [Read More](https://github.com/besstiolle/orm-ms/issues?milestone=1&state=open)
+#### Version 0.2.0
 
-#### Version 0.1.?
 *  **ADD** : DOUBLE type Field [Read More](https://github.com/besstiolle/orm-ms/issues/33)
 *  **ADD** : Catching Mysql Exception [Read More](https://github.com/besstiolle/orm-ms/issues/13)
 *  **ADD** : Exception is now thrown when field doesn't exists in Criteria system [Read More](https://github.com/besstiolle/orm-ms/issues/29)
+*  **ADD** : Implements the Index system of Mysql [Read More](https://github.com/besstiolle/orm-ms/issues/2)
+*  **ADD** : Implements the OrderBy system of Mysql [Read More](https://github.com/besstiolle/orm-ms/issues/35)
+*  **ADD** : Implements the Limit system of Mysql [Read More](https://github.com/besstiolle/orm-ms/issues/36)
+*  **ADD** : Implements a new caching system to improve performance [Read More](https://github.com/besstiolle/orm-ms/issues/23)
+*  **CHANGE** : Exception was not understandable for "field not found"  [Read More](https://github.com/besstiolle/orm-ms/issues/37)
 *  **CHANGE** : The module OrmUT won't install table anymore during it's own installation
 *  **CHANGE** : the deprecated SetParameters from the "Orm*.module.php" files is removed
+*  **CHANGE** : the signature for unique Indexes is changed [Read More](https://github.com/besstiolle/orm-ms/issues/22)
 *  **FIX** : the DATETIME Field finally work
+
+### Version 0.1.x [Read More](https://github.com/besstiolle/orm-ms/issues?milestone=1&state=open)
 
 #### Version 0.1.1
 *  **FIX** : some mistakes caused by the refactoring of version 0.1.0
