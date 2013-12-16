@@ -43,7 +43,7 @@ The code after adding all your fields :
 $this->garnishAutoincrement();
 ```
 
-### the UUID Field
+### The UUID Field
 
 The UUID Field is a shortcut to define a varchar(36) which need to match the pattern of an [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
@@ -56,3 +56,20 @@ $this->add(new OrmField('uuid'
 ```
 
 > An UUID Field can be nullable if you specified it
+
+### Set a default OrderBy for your entity
+
+You can add a default OrderBy that can be still overloaded in your code. Simply add this code to your Entity declaration.
+
+```php
+$this->garnishDefaultOrderBy(new OrmOrderBy(array('field1'=>OrmOrderBy::ASC,'field2'=>OrmOrderBy::DESC)));
+```
+
+This code is also available.
+
+```php
+$this->addAsc('field1');
+$this->addDesc('field2');
+```
+
+Each Select* function will now return the result ordered by the field1 ASC and field2 DESC
