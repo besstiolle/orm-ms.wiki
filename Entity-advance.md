@@ -59,7 +59,7 @@ $this->add(new OrmField('uuid'
 
 ### Set a default OrderBy for your entity
 
-You can add a default OrderBy that can be still overloaded in your code. Simply add this code to your Entity declaration.
+You can add a default OrderBy that [can be still overloaded](CRUD-advanced#overload-the-default-orderby-of-an-entity) in your code. Simply add this code to your Entity declaration.
 
 ```php
 $this->garnishDefaultOrderBy(new OrmOrderBy(array('field1'=>OrmOrderBy::ASC,'field2'=>OrmOrderBy::DESC)));
@@ -72,4 +72,4 @@ $this->addAsc('field1');
 $this->addDesc('field2');
 ```
 
-Each Select* function will now return the result ordered by the field1 ASC and field2 DESC
+Each Find* function will now return the result ordered by the field1 ASC and field2 DESC
