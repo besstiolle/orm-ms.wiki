@@ -64,7 +64,7 @@ We won't write here all the possible replacements, there is too much possibility
 
 If you are stuck you have two possibilities : 
  * [Ask us](How-Participate)
- * Let your Sql Query
+ * It may be too difficult to use it under an Orm layer ? Don't try to change it. No problem, the Orm Framework knows live with SQL queries at its sides.
 
 ### Step 4 : don't forget
 
