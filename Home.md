@@ -15,7 +15,7 @@ Welcome to the Orm Framework wiki!
 *  **[The Guide Of Migration](wiki/The-Guide-Of-Migration)** **TODO** : Some advices to help you migrate your projects with this framework.
 
 ### I want to play in God mode
-*  **[How participate](wiki/How-Participate)** **TODO** : All the documentation to help you participate to this amazing project
+*  **[How participate](wiki/How-Participate)** : All the documentation to help you participate to this amazing project
 *  **[The limits](wiki/Limitations)** : Learn some informations about the limit of the framework
 *  **[Read the changelog](wiki/Changelog)** : Learn about the last evolution of our API.
 
