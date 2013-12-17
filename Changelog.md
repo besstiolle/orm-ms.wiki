@@ -11,6 +11,7 @@
 *  **ADD** : Implements the OrderBy system of Mysql [Read More](https://github.com/besstiolle/orm-ms/issues/35)
 *  **ADD** : Implements the Limit system of Mysql [Read More](https://github.com/besstiolle/orm-ms/issues/36)
 *  **ADD** : Implements a new caching system to improve performance [Read More](https://github.com/besstiolle/orm-ms/issues/23)
+*  **ADD** : Implements Criterias [Read More](https://github.com/besstiolle/orm-ms/issues/26)
 *  **CHANGE** : Exception was not understandable for "field not found"  [Read More](https://github.com/besstiolle/orm-ms/issues/37)
 *  **CHANGE** : The module OrmUT won't install table anymore during it's own installation
 *  **CHANGE** : the deprecated SetParameters from the "Orm*.module.php" files is removed
