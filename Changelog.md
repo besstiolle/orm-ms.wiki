@@ -2,6 +2,21 @@
 
 ### Version 0.2.x [Read More](https://github.com/besstiolle/orm-ms/issues?milestone=2&state=open)
 
+#### Version 0.2.1
+* **ADD** : Improve admin style of Orm
+* **ADD** : Cancel button in edtion of OrmSkeleton
+* **ADD** : Primary key can now be set manually if not an autoincrement PK [Read More](https://github.com/besstiolle/orm-ms/issues/51)
+* **CHANGE** : remove old files unused anymore
+* **CHANGE** : Init the log file if it doesn't exists in admin
+* **CHANGE** : remove '%' from query by example LIKE 
+* **FIX** : try to fix definitivly unix pb with name of classes [Read More](https://github.com/besstiolle/orm-ms/issues/52)
+* **FIX** : fix suffix of table in OrmUT
+* **FIX** : fix edtion of OrmSkeleton
+* **FIX** : Fix notice & warn PHP messages
+* **FIX** : Transient fields not skipped at INSERT/DELETE [Read More](https://github.com/besstiolle/orm-ms/issues/50)
+* **FIX** : Double field create a integer field in database [Read More](https://github.com/besstiolle/orm-ms/issues/54)
+* **FIX** : fix utf8 encoding in trace [Read More](https://github.com/besstiolle/orm-ms/issues/53)
+
 #### Version 0.2.0
 
 *  **ADD** : DOUBLE type Field [Read More](https://github.com/besstiolle/orm-ms/issues/33)
