@@ -62,7 +62,7 @@ $this->add(new OrmField('uuid'
 You can add a default OrderBy that [can be still overloaded](CRUD-advanced#overload-the-default-orderby-of-an-entity) in your code. Simply add this code to your Entity declaration.
 
 ```php
-$this->garnishDefaultOrderBy(new OrmOrderBy(array('field1'=>OrmOrderBy::ASC,'field2'=>OrmOrderBy::DESC)));
+$this->garnishDefaultOrderBy(new OrmOrderBy(array('field1'=>OrmOrderBy::$ASC,'field2'=>OrmOrderBy::$DESC)));
 ```
 
 This code is also available.
