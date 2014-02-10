@@ -2,6 +2,20 @@
 
 ### Version 0.2.x [Read More](https://github.com/besstiolle/orm-ms/issues?milestone=2&state=open)
 
+#### Version 0.2.2
+
+* **ADD** : Improve loading of classes in Orm
+ ** /!\ **your Module's constructor must be changed !** [Read More](https://github.com/besstiolle/orm-ms/wiki/The-guide-of-quick-start#wiki-step-2--add-you-own-constructor)
+* **ADD** : Improve Junit
+* **ADD** : ByExample functions now support "OR" condition
+* **ADD** : Permission in the admin panel of ORM
+* **FIX** : errors during installation
+* **FIX** : ByExample $IN functionality was not correct
+* **FIX** : $BETWEEN value was not correct
+* **FIX** : int value 0 skipped as considered as null in updateEntity
+* **FIX** : remove wildcare '%' in "ByExample" functions
+* **FIX** : fix bug "the entity returned by insert function doesn't always have an ID" [Read More](https://github.com/besstiolle/orm-ms/issues/65)
+
 #### Version 0.2.1
 * **ADD** : Improve admin style of Orm
 * **ADD** : Cancel button in edtion of OrmSkeleton
