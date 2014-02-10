@@ -40,11 +40,19 @@ class Foo extends Orm
 ```
 > Note : don't worry about the CMSModule functions, You will still be able to use them.
 
-### Step 2 : Define your own Entities
+### Step 2 : Add you own constructor
+```php
+	function __construct() {
+		spl_autoload_register(array($this,'autoload_framework'));
+		$this->scan();
+	}
+```
+
+### Step 3 : Define your own Entities
 
 *  Read more about the definitions of the [Basic Entities](Entity-the-basic) and the [Advances Entities](Entity-advance)
 
-### Step 3 : Code baby, code...
+### Step 4 : Code baby, code...
 
 *  You can using the CRUD methods to start your module. Create Read Update and Delete operations are very simple functions into the Orm Framework. [Read more](https://github.com/besstiolle/orm-ms/wiki/CRUD-the-basic)
 
