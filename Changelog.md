@@ -1,5 +1,21 @@
 ### Version 0.3.x [Read More](https://github.com/besstiolle/orm-ms/issues?milestone=3&state=open)
 
+* **ADD** : Composite Primary Key [Read More](https://github.com/besstiolle/orm-ms/issues/4)
+* **ADD** : Virtual Alias to allow multiple FK pointing on multiple PK 
+* **ADD** : Autoload the list of entity in AK Field 
+* **ADD** : Autoload the entity in FK Field
+* **ADD** :  function to convert $params to Entity [Read More](https://github.com/besstiolle/orm-ms/issues/44)
+* **ADD** :  A sqlException is thwrow instead the classique Exception [Read More](https://github.com/besstiolle/orm-ms/issues/38)
+* **ADD** : function populateFields(xxx) to populate manually all distant entity inside one/more entity (AK/FK/alias)
+* **ADD** : function populateAKField(xxx) to load manually a list of entity inside a AK Field
+* **ADD** : function populateFKField(xxx) to load manually an entity inside a AK Field
+* **ADD** : function populateAliasField(xxx) to load manually an entity inside a Alias
+
+* **CHANGE** : in a entity loaded (findBy*) the AK Field is not an array on Id anymore but an array of Entity
+* **CHANGE** : in a entity loaded (findBy*) the FK Field is not an Id anymore but an Entity
+
+* **FIX** :  [Core] save() must not distinct update/insert with an id null/setted [Read More](https://github.com/besstiolle/orm-ms/issues/64)
+
 ### Version 0.2.x [Read More](https://github.com/besstiolle/orm-ms/issues?milestone=2&state=open)
 
 #### Version 0.2.2
