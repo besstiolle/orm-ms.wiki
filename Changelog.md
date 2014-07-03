@@ -10,11 +10,9 @@
 * **ADD** : function populateAKField(xxx) to load manually a list of entity inside a AK Field
 * **ADD** : function populateFKField(xxx) to load manually an entity inside a AK Field
 * **ADD** : function populateAliasField(xxx) to load manually an entity inside a Alias
-
 * **CHANGE** : in a entity loaded (findBy*) the AK Field is not an array on Id anymore but an array of Entity
 * **CHANGE** : in a entity loaded (findBy*) the FK Field is not an Id anymore but an Entity
 * **CHANGE** : rewrite the constructor part for each module (again... ) [Read More](https://github.com/besstiolle/orm-ms/wiki/The-guide-of-quick-start#step-2-version-03x-)
-
 * **FIX** :  [Core] save() must not distinct update/insert with an id null/setted [Read More](https://github.com/besstiolle/orm-ms/issues/64)
 
 ### Version 0.2.x [Read More](https://github.com/besstiolle/orm-ms/issues?milestone=2&state=open)
