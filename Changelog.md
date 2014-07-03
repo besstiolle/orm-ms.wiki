@@ -13,6 +13,7 @@
 
 * **CHANGE** : in a entity loaded (findBy*) the AK Field is not an array on Id anymore but an array of Entity
 * **CHANGE** : in a entity loaded (findBy*) the FK Field is not an Id anymore but an Entity
+* **CHANGE** : rewrite the constructor part for each module (again... ) [Read More](https://github.com/besstiolle/orm-ms/wiki/The-guide-of-quick-start#step-2-version-03x-)
 
 * **FIX** :  [Core] save() must not distinct update/insert with an id null/setted [Read More](https://github.com/besstiolle/orm-ms/issues/64)
 
@@ -21,7 +22,7 @@
 #### Version 0.2.2
 
 * **ADD** : Improve loading of classes in Orm
- ** /!\ **your Module's constructor must be changed !** [Read More](https://github.com/besstiolle/orm-ms/wiki/The-guide-of-quick-start#wiki-step-2--add-you-own-constructor)
+ ** /!\ **your Module's constructor must be changed !** [Read More](https://github.com/besstiolle/orm-ms/wiki/The-guide-of-quick-start#step-2-version-022--add-you-own-constructor)
 * **ADD** : Improve Junit
 * **ADD** : ByExample functions now support "OR" condition
 * **ADD** : Permission in the admin panel of ORM
