@@ -28,7 +28,6 @@ if( !is_readable( $Orm ) ) {
 }
 require_once($Orm);
 ```
-
 *  Always in the file `./modules/Foo/Foo.module.php`, your module Foo usually extends the CmsModule class like this
 
 ```php
@@ -40,7 +39,11 @@ class Foo extends Orm
 ```
 > Note : don't worry about the CMSModule functions, You will still be able to use them.
 
-### Step 2 : Add you own constructor
+### Step 2 **Version 0.3.x** : 
+
+You can skip this part
+
+### Step 2 **Version 0.2.2** : Add you own constructor
 ```php
 	function __construct() {
 		spl_autoload_register(array($this,'autoload_framework'));
