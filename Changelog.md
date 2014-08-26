@@ -12,6 +12,8 @@
 * **ADD** : function populateAKField(xxx) to load manually a list of entity inside a AK Field
 * **ADD** : function populateFKField(xxx) to load manually an entity inside a AK Field
 * **ADD** : function populateAliasField(xxx) to load manually an entity inside a Alias
+* **ADD** :  function in admin of Orm to generate the PHP code of a DB table [Read More](https://github.com/besstiolle/orm-ms/issues/46)
+* **ADD** :  function in admin of Orm to compare an Entity and its table in DB [Read More](https://github.com/besstiolle/orm-ms/issues/45) [Read More](https://github.com/besstiolle/orm-ms/issues/60)
 * **CHANGE** : in a entity loaded (findBy*) the AK Field is not an array on Id anymore but an array of Entity
 * **CHANGE** : in a entity loaded (findBy*) the FK Field is not an Id anymore but an Entity
 * **CHANGE** : Improve the "IllegalConfigurationException" when errors is thrown [Read More](https://github.com/besstiolle/orm-ms/issues/62) 
