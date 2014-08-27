@@ -78,5 +78,7 @@ You're up to date :)
 
 ### You had a 0.2.x version
 
-Remove the constructor in your own module.
-Uninstall OrmSkeleton and OrmUt if it's necessary.
+* Remove the constructor in your own module.
+* Uninstall OrmSkeleton and OrmUt if it's necessary.
+* When using a function findBy*, the AK Field is not an array of number/ids anymore but an array of PHP Object : all the linked Entities
+* When using a function findBy*, the AK Field is not a number/id anymore but a PHP Object : the linked Entity
