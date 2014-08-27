@@ -2,6 +2,8 @@
 
 #### Version 0.3.0
 
+Please, read the manual for [upgrading your version](wiki/The-guide-of-quick-start#upgrade-the-orm-framework).
+
 * **ADD** : Composite Primary Key [Read More](https://github.com/besstiolle/orm-ms/issues/4)
 * **ADD** : Virtual Alias to allow multiple FK pointing on multiple PK 
 * **ADD** : Autoload the list of entity in AK Field 
