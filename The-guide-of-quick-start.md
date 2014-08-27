@@ -1,3 +1,5 @@
+## Install the Orm Framework
+
 ### Step 0 : Install the Orm Framework
 
 *  The Orm framework is wrapped into a cmsmadesimple's module. You don't have to change anything. You can download it on [the forge page](http://dev.cmsmadesimple.org/project/files/1250)
@@ -62,3 +64,19 @@ You can skip this part
 *  For an advance use of the framework (count, criteria, ...) you can also take a look inside the [second part of the CRUD](CRUD-advanced) functions
 
 *  Finally you can learn more about our inner functionalities : the [console of log ](log-management), [The caching system](Mechanism-Advanced) and all the rest.
+
+
+## Upgrade the Orm Framework
+
+Even if we hardly try to avoid problems between different versions, we need to accept to break compatibility between 2 majors versions.
+
+Here some advice when you want to change versions.
+
+### You had a 0.3.x version
+
+You're up to date :)
+
+### You had a 0.2.x version
+
+Remove the constructor in your own module.
+Uninstall OrmSkeleton and OrmUt if it's necessary.
