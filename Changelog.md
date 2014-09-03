@@ -1,8 +1,16 @@
 ### Version 0.3.x [Read More](https://github.com/besstiolle/orm-ms/issues?milestone=3&state=open)
 
+Please, read the manual for [upgrading your version](The-guide-of-quick-start#upgrade-the-orm-framework).
+
+#### Version 0.3.1
+
+* **ADD** : new apidoc available [here](http://orm.furie.be/apidoc3.x/index.html)
+* **FIX** :  [Core] Fatal error: Class 'OrmCache' not found in [...]class.OrmCacheNone.php [Read More](https://github.com/besstiolle/orm-ms/issues/80)
+* **FIX** :  [Skeleton][PHP5.3] Parse error: syntax error, unexpected '[' in [...]class.entity.commentSkeleton.php  [Read More](https://github.com/besstiolle/orm-ms/issues/79)
+
+
 #### Version 0.3.0
 
-Please, read the manual for [upgrading your version](The-guide-of-quick-start#upgrade-the-orm-framework).
 
 * **ADD** : Composite Primary Key [Read More](https://github.com/besstiolle/orm-ms/issues/4)
 * **ADD** : Virtual Alias to allow multiple FK pointing on multiple PK 
