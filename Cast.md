@@ -14,9 +14,27 @@ Nullable : can be nullable or required
 
 ### CAST::$INTEGER
 
-Mysql : Is equivalent to the type **INTEGER** in Mysql. 
+Mysql : Is equivalent to the type signed **INTEGER** in Mysql. 
 Size : Must be defined
 Nullable : can be nullable or required
+
+CAST::$INTEGER can accept value between -9223372036854775808 and 9223372036854775807.
+
+* value "" will produce an OrmIllegalArgumentException
+* value "  " will produce an OrmIllegalArgumentException
+* value NULL will produce an OrmIllegalArgumentException
+* value "aaa9" will produce an OrmCastFormatException
+* value "99.99"  will produce an OrmCastFormatException
+* value "0.0"  will produce an OrmCastFormatException
+
+CAST::$INTEGER will be persisted in database under different Mysql types depending on the size's value.
+
+ * Size 1-2 => TINYINT limited from -99 to 99
+ * Size 3-4 => SMALLINT limited from -9999 to 9999
+ * Size 5-6 => MEDIUMINT limited from -999 999 to 999 999
+ * Size 7-9 => INT limited from -999 999 999 to 999 999 999
+ * Size 10-19 => BIGINT (limited from -9223372036854775808 to 9223372036854775807 in accordance with the [mysql limitations](http://dev.mysql.com/doc/refman/5.0/en/integer-types.html) )
+
 
 ### CAST::$NUMERIC
 ### CAST::$DOUBLE
