@@ -18,7 +18,7 @@ Mysql : Is equivalent to the type signed **INTEGER** in Mysql.
 Size : Must be defined
 Nullable : can be nullable or required
 
-CAST::$INTEGER can accept value between -9223372036854775807 and 922337203685477580 in accordance with the (PHP limitations)[http://php.net/manual/en/language.types.integer.php] and (Mysql limitations)[http://dev.mysql.com/doc/refman/5.0/en/integer-types.html]
+CAST::$INTEGER can accept value between -9223372036854775807 and 9223372036854775807 in accordance with the [PHP limitations](http://php.net/manual/en/language.types.integer.php) and [Mysql limitations](http://dev.mysql.com/doc/refman/5.0/en/integer-types.html)
 
 * value "" will produce an OrmIllegalArgumentException
 * value "  " will produce an OrmIllegalArgumentException
@@ -33,7 +33,7 @@ CAST::$INTEGER will be persisted in database under different Mysql types dependi
  * Size 3-4 => SMALLINT limited from -9999 to 9999
  * Size 5-6 => MEDIUMINT limited from -999 999 to 999 999
  * Size 7-9 => INT limited from -999 999 999 to 999 999 999
- * Size 10-19 => BIGINT (limited from -9223372036854775807 to 9223372036854775807 in accordance with the (PHP limitations)[http://php.net/manual/en/language.types.integer.php] and (Mysql limitations)[http://dev.mysql.com/doc/refman/5.0/en/integer-types.html]
+ * Size 10-19 => BIGINT (limited from -9223372036854775807 to 9223372036854775807 in accordance with the [PHP limitations](http://php.net/manual/en/language.types.integer.php) and [Mysql limitations](http://dev.mysql.com/doc/refman/5.0/en/integer-types.html)
 
 
 ### CAST::$NUMERIC
