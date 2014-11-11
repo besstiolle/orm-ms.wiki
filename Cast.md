@@ -32,7 +32,7 @@ Size : Must be defined
 
 Nullable : can be nullable or required
 
-CAST::$INTEGER can accept value between -9223372036854775807 and 9223372036854775807 in accordance with the [PHP limitations](http://php.net/manual/en/language.types.integer.php) and [Mysql limitations](http://dev.mysql.com/doc/refman/5.0/en/integer-types.html)
+CAST::$INTEGER can accept value between -9223372036854775807 and 9223372036854775807 in accordance with the [PHP limitations](http://php.net/manual/en/language.types.integer.php) and [Mysql limitations](http://dev.mysql.com/doc/refman/5.0/en/integer-types.html) on system 64bits. Note that in some case (32bits) the php limitation will force you to use number < 100 000 000 000 000 ([learn more](https://github.com/besstiolle/orm-ms/issues/92))
 
 * value "" will produce an OrmIllegalArgumentException
 * value "  " will produce an OrmIllegalArgumentException
