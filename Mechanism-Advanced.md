@@ -28,3 +28,8 @@ But you will still write the code for :
 * The Foreign Key (the link to other entity)
 * The Mysql Autoincrement (if desired) [read more](https://github.com/besstiolle/orm-ms/wiki/Entity-advance#mysql-autoincrement)
 * The default order [read more](https://github.com/besstiolle/orm-ms/wiki/Entity-advance#set-a-default-orderby-for-your-entity)
+
+
+### The LazyMode
+
+### The Checker
