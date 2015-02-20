@@ -1,15 +1,3 @@
-### The Compound Keys :
-
-*  An Entity can't have a "compound key" (planned for the [0.3.x](https://github.com/besstiolle/orm-ms/issues/milestones))
-
-### Functions with Criterias :
-
-*  the functions find/delete/...ByExamples aren't not implemented yet (planned for the [0.3.x](https://github.com/besstiolle/orm-ms/issues/milestones))
-
-### Lazy Mode
-
-*  The lazy load system is not implemented yet (but it will be implemented... on day... maybe)
-
 ### Orm is Required into other modules
 
 *  Your module Foo need to add some code on the top of your file /modules/Foo/Foo.module.php to be sure that the Orm Framework will be load **BEFORE** your own module : 
