@@ -2,6 +2,25 @@
 
 Please, read the manual for [upgrading your version](The-guide-of-quick-start#upgrade-the-orm-framework).
 
+#### Version 0.3.2
+
+* **ADD** : [ORM] implement Tiny/ Small and Big Integer. [Read More](https://github.com/besstiolle/orm-ms/issues/85)
+* **ADD** : [ORM] Add function ```OrmDb::getBufferQueries()``` to debug the MySQL stack executed [Read More](https://github.com/besstiolle/orm-ms/issues/87)
+* **ADD** : [EXTENSION] add a new module to externalizing the generator & the checker  
+* **CHANGE** : [Skeleton] upgrade method to be commented [Read More](https://github.com/besstiolle/orm-ms/issues/84)
+* **FIX** : [ORM] PHP Catchable fatal error: Object of class converted to string - [...] [Read More](https://github.com/besstiolle/orm-ms/issues/86)
+* **FIX** : [ORM] Parameter set multiple times in FK query [Read More](https://github.com/besstiolle/orm-ms/issues/88)
+* **FIX** : [ORM] updateEntity ignores int 0 values due to empty() function [Read More](https://github.com/besstiolle/orm-ms/issues/90)
+* **FIX** : [ORM] findByExample fail with OrmCriteria:IN used because array values is not appened to the query [Read More](https://github.com/besstiolle/orm-ms/issues/91)
+* **FIX** : [Generator] Add input field to path proposed for entity file save [Read More](https://github.com/besstiolle/orm-ms/issues/94)
+* **FIX** : [Generator] Fields array seems to be dumped to the screen [Read More](https://github.com/besstiolle/orm-ms/issues/95)
+* **FIX** : [Generator] File saved with success ! => message visible at all time [Read More](https://github.com/besstiolle/orm-ms/issues/96)
+* **FIX** : [ORM] Module wich extends ORM can not be loaded if it hadn't any entity declared [Read More](https://github.com/besstiolle/orm-ms/issues/98)
+* **FIX** : [Generator] OrmCAST not set for DOUBLE or FLOAT type [Read More](https://github.com/besstiolle/orm-ms/issues/100)
+* **FIX** : [Generator] Null values not generated correctly [Read More](https://github.com/besstiolle/orm-ms/issues/101)
+* **FIX** : [ORM] Entity with PK of type string musn't generate *_seq table [Read More](https://github.com/besstiolle/orm-ms/issues/102)
+
+
 #### Version 0.3.1
 
 * **ADD** : new apidoc available [here](http://orm.furie.be/apidoc3.x/index.html)
