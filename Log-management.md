@@ -25,6 +25,8 @@ OrmTRACE::warn('Wrong parameter detected');
 OrmTRACE::error('Boom... Head shoot !');
 ```
 
+There is also another level between info and warn : ```OrmTRACE::sql('select * from table');``` but its logically reserved to the inner system of ORM since you don't have to code the MySQL queries anymore ;) 
+
 if the level of debug selected in the admin panel of the module Orm is high enough, your message will be add to the others
 
 Example : if my level of debug selected is WARN
@@ -42,3 +44,14 @@ Will produce in the console :
 yyyy-mm-dd hh:mm:ss - [WARN] - Wrong parameter detected
 yyyy-mm-dd hh:mm:ss - [ERROR] - Boom... Head shoot !
 ```
+
+### Debug the Mysql Stack Trace
+
+Since the version 0.3.2 ORM will persist the last Queries in a custom stack. You can print these queries anytime you need (for debug)
+
+```
+//Display the lastest 5 queries for your debug
+var_dump(OrmDb::getBufferQueries());
+```
+
+You can also set a different size for this stack (5 by default) simply coding ```OrmDb::setBufferLength(20); ``` before executing your own code.
