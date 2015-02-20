@@ -5,9 +5,12 @@ Please, read the manual for [upgrading your version](The-guide-of-quick-start#up
 #### Version 0.3.2
 
 * **ADD** : [ORM] implement Tiny/ Small and Big Integer. [Read More](https://github.com/besstiolle/orm-ms/issues/85)
-* **ADD** : [ORM] Add function ```OrmDb::getBufferQueries()``` to debug the MySQL stack executed [Read More](https://github.com/besstiolle/orm-ms/issues/87)
+* **ADD** : [ORM] Add function ```OrmDb::getBufferQueries()``` to debug the MySQL stack executed [Read More]
+* **ADD** : [ORM] Add new level for log between debug and info : SQL
 * **ADD** : [EXTENSION] add a new module to externalizing the generator & the checker  
+* **ADD** : [ORM] add error when the log can't be written.
 * **CHANGE** : [Skeleton] upgrade method to be commented [Read More](https://github.com/besstiolle/orm-ms/issues/84)
+* **CHANGE** : [ORM] allow nullable Field + default value
 * **FIX** : [ORM] PHP Catchable fatal error: Object of class converted to string - [...] [Read More](https://github.com/besstiolle/orm-ms/issues/86)
 * **FIX** : [ORM] Parameter set multiple times in FK query [Read More](https://github.com/besstiolle/orm-ms/issues/88)
 * **FIX** : [ORM] updateEntity ignores int 0 values due to empty() function [Read More](https://github.com/besstiolle/orm-ms/issues/90)
@@ -19,7 +22,11 @@ Please, read the manual for [upgrading your version](The-guide-of-quick-start#up
 * **FIX** : [Generator] OrmCAST not set for DOUBLE or FLOAT type [Read More](https://github.com/besstiolle/orm-ms/issues/100)
 * **FIX** : [Generator] Null values not generated correctly [Read More](https://github.com/besstiolle/orm-ms/issues/101)
 * **FIX** : [ORM] Entity with PK of type string musn't generate *_seq table [Read More](https://github.com/besstiolle/orm-ms/issues/102)
-
+* **FIX** : [ORM] fix catching of SQL Exception
+* **FIX** : [ORM] fix bug with LIMIT word
+* **FIX** : [ORM] fix bug with new beta2 of cmsms
+* **FIX** : [Generator] fix name of file generated
+* **FIX** : [Checker] fix bug in the functionality "checking"
 
 #### Version 0.3.1
 
