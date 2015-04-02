@@ -2,6 +2,21 @@
 
 Please, read the manual for [upgrading your version](The-guide-of-quick-start#upgrade-the-orm-framework).
 
+#### Version 0.3.3
+
+* **ADD** : [ORM] add new function to transform OrmEntity into array
+* **ADD** : [ORM] add new functions SelectCount/Min/Max/Sum/Avg ByExample
+* **CHANGE** : [ORM] minimal version of cmsms is now 1.11.12
+* **CHANGE** : [ORM] new autoloading (thank you Calguy1000)
+* **FIX** : [ORM] PHP notice in admin panel
+* **FIX** : [ORM] PHP notice when throwing exception
+* **FIX** : [ORM] fix possible flaw in OrmTrace
+* **FIX** : [ORM] fix error with OrmDb::createIndex()
+* **FIX** : [ORM] fix error with generation of Unique-Index
+* **FIX** : [EXTENSION] fix bug in name of generated files
+* **FIX** : [SKELETON] fix bug with cmcmsms V2.x
+
+
 #### Version 0.3.2
 
 * **ADD** : [ORM] implement Tiny/ Small and Big Integer. [Read More](https://github.com/besstiolle/orm-ms/issues/85)
