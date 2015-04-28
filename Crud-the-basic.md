@@ -68,7 +68,7 @@ OrmCore::update(new Bar(),$bar);
 You can delete a Entity Bar with its id(s)
 
 ```php
-OrmCore::deleteById(new Bar(),23);
+
 OrmCore::deleteByIds(new Bar(),array(23,24,25));
 ```
 
